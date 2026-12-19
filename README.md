@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Baerorozco
+- 👋 Hi, I’m Baer orozco
 - 🌱 I’m currently learning Data Analytics
 - 📫 How to reach me Baerorozco@gmail.com
 
